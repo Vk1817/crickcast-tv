@@ -251,7 +251,7 @@
     {
       "id": "euro",
       "name": "Euro Sports - South Africa vs Bangladesh",
-      "iframeSrc": "https://sportlink-json.pages.dev/drm?url=https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+      "iframeSrc": "https://sportlink10-ajp.pages.dev/cc2?id=EURO",
       "category": "Cricket",
       "logourl": "",
       "updated_at": "2026-10-22T06:08:03.054Z"
