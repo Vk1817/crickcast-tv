@@ -147,6 +147,14 @@
       "updated_at": "2026-10-28T08:11:08.751Z"
     },
     {
+      "id": "fox505",
+      "name": "Fox Cricket",
+      "iframeSrc": "https://sportlink-json.pages.dev/fox505",
+      "category": "Cricket",
+      "logourl": "",
+      "updated_at": "2026-11-07T12:12:55.209Z"
+    },
+    {
       "id": "s1",
       "name": "Sony Sports 1 ios",
       "iframeSrc": "https://sportlink-json.pages.dev/S1",
