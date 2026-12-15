@@ -273,6 +273,14 @@
       "updated_at": "2026-11-06T08:09:12.065Z"
     },
     {
+      "id": "Fancode2",
+      "name": "Fancode - Backup Stream, Never Miss A Ball",
+      "iframeSrc": "https://sportlink-json.pages.dev/drm?url=https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|drmScheme=clearkey&drmLicense=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+      "category": "Cricket",
+      "logourl": "",
+      "updated_at": "2026-11-06T08:09:12.065Z"
+    },
+    {
       "id": "w",
       "name": "India Vs Sri Lanka",
       "iframeSrc": "https://crickcast-cricbuzz.pages.dev/?id=B0HMH452DJ",
