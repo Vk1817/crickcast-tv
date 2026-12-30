@@ -331,7 +331,7 @@
     {
       "id": "sky1",
       "name": "sky sports NZ",
-      "iframeSrc": "https://sportlink-json.pages.dev/skycricket",
+      "iframeSrc": "https://crickcast-test.pages.dev/sky",
       "category": "Cricket",
       "logourl": "",
       "updated_at": "2026-10-29T23:50:37.246Z"
